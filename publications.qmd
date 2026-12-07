@@ -13,37 +13,37 @@ title: Publications
 
 </ol>
 
----
+------------------------------------------------------------------------
 
 # Peer-reviewed publications
 
 ### 2026
 
-<li>Marcos, F.M., dos Santos, C.L., Seraglio, N.A., & Licht, M.A. (2026). Seeding rate effects on soybean seed yield
-components and economic return. Agronomy Journal, 118, 5.
- <a target="_blank" class="button-react" href="https://doi.org/10.1002/agj2.70534"> go to article</a></li>
+<li> dos Santos, C.L., Puntel, A. Laila, Bullock, D.S., & Miguez, F.E.
+	(2026). Improving crop phenology detection through nonlinear modeling
+	of satellite vegetation indices.  Agronomy Journal, 118, 6.<a target="_blank" class="button-react" href="https://doi.org/10.1002/agj2.70646"> go to article</a></li>
 
+<li>Allende M.N., dos Santos, Carlin, J., Kelley, J., & ELli, E.F.
+	(2026). Night-time temperatures associated with maize yield variability
+	in Arkansas, USA. Agricultural \&  Environmental Letters, 11(2):e70112.<a target="_blank" class="button-react" href="https://doi.org/10.1002/ael2.70112"> go to article</a></li>
 
+<li>Elli, E.F.,  dos Santos, C.L., Fernandes, S.B., Salmeron, M.,
+	Battisti, R., \& N Nóia Júnior, R.S.  (2026). Synergistic maturity
+	group and planting date adaptation sustains irrigated soybean yields
+	under warming. Agricultural \& Environmental Letters, 11(2):e70100.<a target="_blank" class="button-react" href="https://doi.org/10.1002/ael2.70100"> go to article</a></li>
+	
+
+<li>Marcos, F.M., dos Santos, C.L., Seraglio, N.A., & Licht, M.A. (2026). Seeding rate effects on soybean seed yield components and economic return. Agronomy Journal, 118, 5. <a target="_blank" class="button-react" href="https://doi.org/10.1002/agj2.70534"> go to article</a></li>
 
 ### 2025
 
-<li>Pinto, J.G.C., Balboa, G., Mueller, N.,
-	Slater, G., Frels, K.,  dos Santos,
-	C.L., Miguez, F.E., Lollato, R., \&
-	Puntel, L.A. (2025).  Evaluation of APSIM
-	Next Generation for simulating winter
-	wheat growth, yield response to nitrogen,
-	and nitrogen dynamics. Frontiers in
-	Agronomy, 7.
- <a target="_blank" class="button-react" href="https://doi.org/10.3389/fagro.2025.1740421"> go to article</a></li>
-
+<li>Pinto, J.G.C., Balboa, G., Mueller, N., Slater, G., Frels, K., dos Santos, C.L., Miguez, F.E., Lollato, R., & Puntel, L.A. (2025). Evaluation of APSIM Next Generation for simulating winter wheat growth, yield response to nitrogen, and nitrogen dynamics. Frontiers in Agronomy, 7. <a target="_blank" class="button-react" href="https://doi.org/10.3389/fagro.2025.1740421"> go to article</a></li>
 
 <li>Pessotto, M.V., Roberts, T.L., dos Santos, C.L., Hoegenauer, K., Bertucci, M., Ross, J., & Savin, M. (2025). Use of growing degree days to predict aboveground biomass and total nitrogen accumulation of winter cover crops. Agrosys- tems, Geosciences & Environment, 8, 4. <a target="_blank" class="button-react" href="https://doi.org/10.1002/agg2.70249"> go to article</a></li>
 
 <li>dos Santos, Caio L. & Miguez, F. E. (2025). A comparative study of yield monitor data processing methods for on-farm agronomic trials. Agronomy Journal, 117, e70168. <a class="button-react"  target="_blank" href="https://doi.org/10.1002/agj2.70168"> go to article</a></li>
 
 <li>Carvalho-Moore, P., Norsworthy, J., Porri, A., dos Santos, C.L., Barber, T., Sudhakar, S., Meiners, I., & Lerchl, J. (2025). Is glufosinate resitance in Palmer Amaranth spreading in Mississippi County, Arkansas? Weed Science, 73, e62. <a class="button-react"  target="_blank" href="doi.org/10.1017/wsc.2025.10037"> go to article</a></li>
-
 
 ### 2024
 
@@ -82,4 +82,3 @@ dos Santos C.L., T.L. Roberts, and L.C. Purcell. (2021). Leaf Nitrogen Sufficien
 ### 2018
 
 <li>dos Santos, C.L., A.F. De Borja Reis, P. Mazzafera, J.L. Favarin. (2018). Determination of the water potential threshold at which rice growth is impacted. Plants 7, 48. <a class="button-react" target="_blank" href="https://www.mdpi.com/2223-7747/7/3/48"> go to article</a></li>
-
